@@ -73,6 +73,6 @@
   2. 邮件订阅（页脚）：现有网站上这个表单本身就没设置存储位置（后台提示 “needs a storage option”），也就是说目前订阅不会被保存。复刻时先放占位，以后换成 Mailchimp、Buttondown 或 Google Form
   3. 报名（/registration）：INQUIRY 按钮本来就是 mailto 链接，照原样保留，以后可以换成 Google Form
 - **原网站本身的问题**（照原样保留还是顺手修，请你决定）：
-  - 页脚的 GALLERY 链接指向 /GALLERY，会跳转到一个不存在的页面
+  - 页脚的 GALLERY 链接指向 /GALLERY（后来确认：原网站会把它跳转到 /soth，并不是坏链接）
   - 导航拼写：“GIVINIG”“UNIVESITY”
   - 首页“Coach Guanda He”链接到 /videos
