@@ -111,21 +111,24 @@ strong { font-weight: 700; }
   .menu-open .burger span:last-child { transform: translateY(-4.5px) rotate(-45deg); }
   .mobile-menu:not([hidden]) {
     display: flex; flex-direction: column; position: fixed; left: 0; right: 0; bottom: 0; top: var(--header-h, 84px);
-    background: #fff; overflow: auto; padding: 6vw; z-index: 19;
+    background: var(--light-bg); overflow: auto; padding: 0 6vw 6vw; z-index: 19;
   }
-  .mobile-menu-panel ul { list-style: none; margin: 0; padding: 0; text-align: center; }
-  .mobile-menu-panel li { margin: 0 0 3.5vw; }
-  .mobile-menu-panel a, .mobile-folder-open, .mobile-folder-back {
-    --v: 1.2; text-decoration: none; font-size: 7.5vw; line-height: 1.6em;
-  }
-  .mobile-folder-open svg, .mobile-folder-back svg { width: .4em; height: .7em; display: inline-block; vertical-align: middle; }
-  .mobile-folder-back { display: block; margin: 0 auto 5vw; }
+  .menu-open { background: var(--light-bg); }
+  .mobile-menu-panel { flex: 1; display: flex; flex-direction: column; justify-content: center; text-align: center; }
+  .mobile-menu-panel ul { list-style: none; margin: 0; padding: 0; }
+  .mobile-menu-panel li { margin: 0 0 6.5vw; }
+  .mobile-menu-panel a, .mobile-folder-open { text-decoration: none; font-size: 8.5vw; line-height: 1.2; letter-spacing: 0; }
+  .mobile-folder-open svg { width: .3em; height: .55em; display: inline-block; vertical-align: middle; margin-left: .35em; }
+  .mobile-folder-back { font-size: 8vw; line-height: 1.2; color: #777; border: 2px solid #777; padding: 0 .4em; margin: 0 auto 9vw; display: inline-flex; align-items: center; gap: .3em; }
+  .mobile-folder-back svg { width: .3em; height: .55em; }
   .mobile-menu-folder { display: none; }
   .mobile-menu.folder-open .mobile-menu-root { display: none; }
-  .mobile-menu.folder-open .mobile-menu-folder { display: block; }
-  .mobile-menu-folder a { font-size: 5vw; }
-  .mobile-menu-social { margin-top: auto; display: flex; justify-content: center; gap: 6vw; padding-top: 8vw; }
-  .mobile-icon svg { width: 24px; height: 24px; fill: #000; }
+  .mobile-menu.folder-open .mobile-menu-folder { display: flex; }
+  .mobile-menu-folder li { margin-bottom: 9vw; }
+  .mobile-menu-folder ul { padding: 0 6vw; }
+  .mobile-menu-folder a { line-height: 1.05; display: inline-block; }
+  .mobile-menu-social { display: flex; justify-content: center; gap: 4vw; padding-top: 8vw; }
+  .mobile-icon svg { width: 26px; height: 26px; fill: #000; }
 }
 
 /* ------------------------------------------------------------------ sections */
