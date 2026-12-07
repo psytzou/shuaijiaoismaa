@@ -29,7 +29,7 @@ SOCIAL = [('Facebook', 'https://www.facebook.com/UCICW/', 'facebook'), ('X', 'ht
           ('Instagram', 'https://www.instagram.com/usashja/', 'instagram')]
 
 def out_path(p):
-    return os.path.join(OUT, 'index.html') if p == '/' else os.path.join(OUT, *urllib.parse.unquote(p).strip('/').split('/'), 'index.html')
+    return os.path.join(OUT, 'index.html') if p == '/' else os.path.join(OUT, *urllib.parse.unquote_plus(p).strip('/').split('/'), 'index.html')
 
 def rel(cur, target):
     """relative link from page path cur to site path target (keeps query/hash)."""
