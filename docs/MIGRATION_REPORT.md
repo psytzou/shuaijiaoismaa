@@ -51,6 +51,7 @@
 9. **Cookie 提示条**：原网站有 Squarespace 的 Cookie 提示条，新网站本身不设 Cookie，所以没有这个提示条。不过 YouTube 嵌入和 Google Fonts 仍然是第三方服务。
 10. **`/GALLERY` 链接**：页脚的 GALLERY 在原网站会跳转到 `/soth`，新网站做了同样的跳转页。之前调查时我以为这是坏链接，实际不是。
 11. **YouTube 嵌入在部分网络环境下显示“视频不可用”**：这是 YouTube 那边的地区或网络限制，原网站用的是同一批视频，行为相同。
+12. **RSS 地址**：原来是 `/blog?format=rss`，现在是 `/blog/rss.xml`。静态网站无法让旧地址继续输出 RSS。网站地图 `sitemap.xml` 也是新生成的，地址都带末尾斜杠。
 
 ## 4. 功能替换清单（目前是占位，以后需要换成什么）
 

@@ -521,6 +521,7 @@ def page(cur, src, special=None):
 <link rel="icon" href="{fav}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+<link rel="alternate" type="application/rss+xml" title="BLOG - usashja" href="{rel(cur, 'blog/rss.xml') if special != '404' else 'blog/rss.xml'}">
 <link rel="stylesheet" href="{css}">
 </head>
 <body>

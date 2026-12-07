@@ -28,3 +28,4 @@ for b in bad: print('  BROKEN', *b)
 print(f'{len(ext)} distinct external URLs')
 if '-v' in sys.argv:
     for e in sorted(ext): print('  ', e)
+sys.exit(1 if bad else 0)
